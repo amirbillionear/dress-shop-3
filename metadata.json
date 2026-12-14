@@ -1,0 +1,6 @@
+{
+  "name": "VESTRA",
+  "description": "VESTRA menswear outerwear virtual try-on hero showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
